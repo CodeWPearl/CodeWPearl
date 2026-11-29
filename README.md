@@ -7,14 +7,13 @@
 
 <img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/213760705-0d5bf320-4f43-4352-b74b-0889ae726bf7.gif">
 
-
+- 💬 SDE at **QI**
+  
 - 🔭 I’m interested in **dev and agentic ai**
 
 - 🌱 I’m currently learning **go lang nd gen ai**
 
 - 🤝 I’m eager to contribute to **open-source projects , collaborations, and learn from fellow developers.**
-
-- 💬 Ask me about **next.js,node.js**
 
 - 📫 How to reach me **hirepearlqueenray@gmail.com**
 
